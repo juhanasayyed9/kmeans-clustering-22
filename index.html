@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-Means Clustering Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>K-Means Clustering</h1>
+    <p>A simple interactive demo of an unsupervised machine learning algorithm.</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>About K-Means</h2>
+      <p>K-Means is a machine learning algorithm that groups similar data points into clusters. It tries to place points into groups based on their distance from the cluster centre.</p>
+    </section>
+    <section class="card controls">
+      <h2>Try the Demo</h2>
+      <label for="k">Number of clusters (K): <span id="kLabel">3</span></label>
+      <input id="k" type="range" min="2" max="5" value="3">
+      <button id="generate">Generate Points</button>
+      <button id="cluster">Run Clustering</button>
+      <canvas id="chart" width="650" height="330"></canvas>
+      <p id="message">Click Generate Points to begin.</p>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol>
+        <li>Choose the number of clusters (K).</li>
+        <li>Generate a set of random points.</li>
+        <li>Assign each point to the nearest centre.</li>
+        <li>Update the centres and repeat until the groups stop changing.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2>Applications</h2>
+      <p>Customer grouping, image compression, organising data and finding patterns.</p>
+    </section>
+  </main>
+  <footer>Mini Machine Learning Project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
